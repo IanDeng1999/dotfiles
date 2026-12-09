@@ -1,0 +1,30 @@
+[startup]
+tiled = true
+daemon = true
+
+[keybindings]
+leader_key = "ctrl+k"
+leader_twice = "send"
+preset = "tuios"
+
+[keybindings.prefix_mode]
+split_vertical = ["v"]
+split_horizontal = ["-"]
+
+close_window = ["x"]
+close_workspace = ["X"]
+
+prefix_detach = ["q"]
+prefix_close_session = ["Q"]
+
+terminal_focus_left = ["h"]
+focus_down = ["j"]
+focus_up = ["k"]
+terminal_focus_right = ["l"]
+
+prefix_workspace_switcher = ["w"]
+
+prefix_review = []
+prefix_quit = []
+prefix_workspace = []
+display_panes = []
