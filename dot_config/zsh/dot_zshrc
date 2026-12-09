@@ -1,48 +1,14 @@
 export PATH="$HOME/.local/bin:$PATH"
 
-# Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.config/zsh/.zshrc.
-# Initialization code that may require console input (password prompts, [y/n]
-# confirmations, etc.) must go above this block; everything else may go below.
-
-# Proxy
-
-export EDITOR=nvim
+export EDITOR=vim
 
 # env
 source "$ZDOTDIR/.zshenv"
-
-# plugins & plugin manager
-_zinit_file="$HOME/.local/share/zinit/zinit.git/zinit.zsh"
-if [[ -r "$_zinit_file" ]]; then
-  source "$_zinit_file"
-  autoload -Uz _zinit
-else
-  return 0
-fi
-unset _zinit_file
-
-# super smart autocompletions
-# curl -fsSL https://raw.githubusercontent.com/Giammarco-Ferranti/deja/main/install.sh | sh
-zinit ice wait"0" lucid depth=1 pick"deja.plugin.zsh"
-zinit light Giammarco-Ferranti/deja# deja overrides
-export DEJA_ACCEPT_KEY=^l
-export DEJA_CYCLE_KEY=^N
-export DEJA_CYCLE_FUZZY_KEY=
-export DEJA_CYCLE_FUZZY_BACK_KEY=
-export DEJA_TOGGLE_EMPTY_KEY=
-
-# syntax highlighting
-zinit light zsh-users/zsh-syntax-highlighting
-
-# pretty prompt
-zinit ice depth=1; zinit light romkatv/powerlevel10k
 
 
 # aliases
 # socat TCP-LISTEN:3001,bind=127.0.0.1,fork TCP:x.x.x.x:3001
 alias z="zoxide"
-alias vim="nvim"
-alias vi="nvim"
 
 alias ms='tuios attach main -c'
 alias cs='tuios attach core -c'
@@ -66,6 +32,3 @@ HISTSIZE=1000000
 SAVEHIST=1000000
 bindkey '^K' up-line-or-history
 bindkey '^J' down-line-or-history
-
-# To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
-[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
