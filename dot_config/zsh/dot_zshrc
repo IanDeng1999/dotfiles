@@ -44,9 +44,9 @@ alias z="zoxide"
 alias vim="nvim"
 alias vi="nvim"
 
-alias ms='tmux new-session -A -s main'
-alias cs='tmux new-session -A -s core'
-alias ss='tmux new-session -A -s services'
+alias ms='tuios attach main -c'
+alias cs='tuios attach core -c'
+alias ss='tuios attach services -c'
 alias tls='tmux ls'
 
 alias crd="chezmoi re-add"
