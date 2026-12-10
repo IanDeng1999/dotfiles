@@ -24,6 +24,10 @@ terminal_focus_right = ["l"]
 
 prefix_workspace_switcher = ["w"]
 
+# Free j/k from preset actions for pane navigation.
+prefix_jump_notif = []
+prefix_keybinds = []
+
 prefix_review = []
 prefix_quit = []
 prefix_workspace = []

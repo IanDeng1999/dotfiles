@@ -8,9 +8,9 @@
     }
   },
   "collapseChangelog": true,
-  "defaultProvider": "xiaomi",
-  "defaultModel": "mimo-v2.6-flash",
-  "lastChangelogVersion": "1.4.0",
+  "defaultProvider": "zai-coding-cn",
+  "defaultModel": "glm-5.3-flash",
+  "lastChangelogVersion": "1.9.0",
   "defaultThinkingLevel": "middle",
   "packages": [
     "npm:pi-chrome",
@@ -37,5 +37,8 @@
   "terminal": {
     "showTerminalProgress": true
   },
-  "tuiMode": "regular"
+  "tuiMode": "regular",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-chrome\",\"scope\":\"user\"}": "0.15.57"
+  }
 }

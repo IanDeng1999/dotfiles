@@ -1,3 +1,9 @@
+# Keep instant prompt before initialization that does not require console input.
+source "${ZDOTDIR:-${HOME}}/p10k.zsh"
+
+# Zim Framework
+source "${ZDOTDIR:-${HOME}}/zimfw.zsh"
+
 export PATH="$HOME/.local/bin:$PATH"
 
 export EDITOR=vim
