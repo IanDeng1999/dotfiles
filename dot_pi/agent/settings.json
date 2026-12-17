@@ -17,14 +17,14 @@
     "npm:pi-context-view",
     "npm:pi-slate"
   ],
-  "theme": "catppuccin-frappe-rosewater",
+  "theme": "catppuccin-frappe-pink",
   "quietStartup": "header",
   "clearOnStart": true,
   "terminal": {
     "showTerminalProgress": true,
     "showImages": true
   },
-  "tuiMode": "regular",
+  "tuiMode": "fullscreen",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.10",
     "{\"source\":\"npm:awesome-pi-themes\",\"scope\":\"user\"}": "1.2.19",
@@ -32,5 +32,6 @@
     "{\"source\":\"npm:pi-slate\",\"scope\":\"user\"}": "0.4.5"
   },
   "showHardwareCursor": false,
-  "editorPaddingX": 0
+  "editorPaddingX": 0,
+  "fullscreenWheelScrollLines": "auto"
 }
