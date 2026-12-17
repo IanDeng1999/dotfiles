@@ -38,3 +38,6 @@ HISTSIZE=1000000
 SAVEHIST=1000000
 bindkey '^K' up-line-or-history
 bindkey '^J' down-line-or-history
+
+# Accept the current autosuggestion with Ctrl+L.
+bindkey '^L' autosuggest-accept
