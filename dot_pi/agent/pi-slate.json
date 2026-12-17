@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"surfaces": [
+		"header",
+		"footer",
+		"editor",
+		"sidebar",
+		"tool-cards",
+		"transcript"
+	],
+	"composerMetadata": "standard",
+	"focused": false,
+	"footer": "standard",
+	"sidebarTokenDetails": true
+}

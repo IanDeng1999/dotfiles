@@ -10,35 +10,27 @@
   "collapseChangelog": true,
   "defaultProvider": "zai-coding-cn",
   "defaultModel": "glm-5.3-flash",
-  "lastChangelogVersion": "1.9.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultThinkingLevel": "middle",
   "packages": [
-    "npm:pi-chrome",
-    "npm:pi-cc-header",
-    "npm:pi-zentui",
-    "npm:pi-autosuggestions",
-    "npm:@pi-lab/input-history"
+    "npm:@pi-lab/input-history",
+    "npm:pi-context-view",
+    "npm:pi-slate"
   ],
-  "theme": "dark",
-  "quietStartup": true,
+  "theme": "catppuccin-frappe-rosewater",
+  "quietStartup": "header",
   "clearOnStart": true,
-  "ccHeader": {
-    "color": "w",
-    "ver": 1,
-    "grad": true,
-    "lines": false,
-    "pkg": true,
-    "speed": 25,
-    "slogan": "Ian Coding...",
-    "sloganOn": true,
-    "sloganColor": true,
-    "disabled": false
-  },
   "terminal": {
-    "showTerminalProgress": true
+    "showTerminalProgress": true,
+    "showImages": true
   },
   "tuiMode": "regular",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-chrome\",\"scope\":\"user\"}": "0.15.57"
-  }
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.10",
+    "{\"source\":\"npm:awesome-pi-themes\",\"scope\":\"user\"}": "1.2.19",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:pi-slate\",\"scope\":\"user\"}": "0.4.5"
+  },
+  "showHardwareCursor": false,
+  "editorPaddingX": 0
 }
